@@ -7,5 +7,5 @@ Plandaki kabul kontrollerini karşılayan en küçük değişikliği yap. CLAUDE
 Bitirince şunları döndür:
 
 - **Değişen:** Dosyalar ve kısa açıklama.
-- **Çalıştırılan kontroller:** CHECKS.md'deki komutlar ve sonuçları.
+- **Çalıştırılan kontroller:** CLAUDE.md'deki komutlar ve sonuçları.
 - **Doğrulanmayan:** Kontrol edilemeyen noktalar.
